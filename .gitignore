@@ -215,3 +215,10 @@ __marimo__/
 # Streamlit
 .streamlit/secrets.toml
 .DS_Store
+
+borders
+btop
+configstore
+github-copilot
+htop
+uv

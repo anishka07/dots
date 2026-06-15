@@ -4,5 +4,6 @@ font-size = 14
 macos-option-as-alt = left
 keybind = cmd+t=unbind
 command = ~/.config/tmux/start.sh
-background-blur-radius = 20
+background-opacity = 0.9
+background-blur = 6
 font-family = "JetBrainsMono Nerd Font"

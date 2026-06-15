@@ -1,7 +1,3 @@
 return {
-  {
-    "kylechui/nvim-surround",
-    event = "VeryLazy",
-    config = true,
-  },
+  "tpope/vim-surround",
 }
