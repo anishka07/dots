@@ -1,0 +1,9 @@
+working-directory = /Users/anishkamukherjee
+theme = catppuccin-mocha.conf  
+font-size = 14
+macos-option-as-alt = left
+keybind = cmd+t=unbind
+command = ~/.config/tmux/start.sh
+background-opacity = 0.8
+background-blur = 6
+font-family = "JetBrainsMono Nerd Font"
